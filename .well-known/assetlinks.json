@@ -5,6 +5,8 @@
       "namespace": "android_app",
       "package_name": "com.shanguaih.datenightsanctuary",
       "sha256_cert_fingerprints": [
+        "0F:00:69:1A:D8:EB:00:73:31:63:25:63:FC:99:EB:95:79:5E:29:14:61:95:BA:DD:55:52:18:A8:0E:9D:6E:0E",
+        "70:F0:48:17:04:78:BA:BD:90:57:84:6A:E2:58:90:B5:E8:E2:76:AC:FC:4E:49:E3:A5:4E:D5:01:79:10:CF:B5",
         "33:B1:94:92:C9:DD:ED:68:00:DA:BB:24:33:6F:52:16:53:ED:9B:1D:18:E2:C0:9B:8B:D1:C5:A3:78:8E:7C:25"
       ]
     }
